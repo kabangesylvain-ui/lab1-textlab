@@ -22,33 +22,38 @@ L'application est déployée et accessible ici : [TextLab sur Hugging Face](http
 5. **Recherche FAQ** : recherche sémantique dans une liste de questions fréquentes.
 6. **Recherche sémantique** (extension) : upload d'un fichier `.txt` et recherche des passages les plus pertinents.
 
+## 📸 Aperçu
+
+![Aperçu de l'application](Image/sentiment.png)
+
 ## 🖼️ Captures d'écran
 
 ### Analyse de sentiment
-![Sentiment](sentiment.png)
+![Sentiment](Image/sentiment.png)
 
 ### Reconnaissance d'entités nommées
-![Entités](entites.png)
+![Entités](Image/entites.png)
 
 ### Remplissez le champ vide (Fill-mask)
-![Fill-mask](fillmask.png)
+![Fill-mask](Image/fillmask.png)
 
 ### Classification Zero-shot
-![Zero-shot](zeroshot.png)
+![Zero-shot](Image/zeroshot.png)
 
 ## 📊 Évaluation et analyses
 
 ### Accuracy
-![Accuracy](accuracy.png)
+![Accuracy](Image/accuracy.png)
 
 ### Accuracy (TODO 1)
-![Accuracy TODO 1](accuracy_todo1.png)
+![Accuracy TODO 1](Image/accuracy_todo1.png)
 
 ### Statistiques des tokens
-![Token stats](token_stats.png)
+![Token stats](Image/token_stats.png)
 
 ### Matrice
-![Matrice](matrice.png)
+![Matrice](Image/matrice.png)
+
 
 ## 🛠️ Installation et lancement
 
