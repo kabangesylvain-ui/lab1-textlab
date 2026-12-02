@@ -21,6 +21,15 @@ L'application est déployée et accessible ici : [TextLab sur Hugging Face](http
 5. **Recherche FAQ** : Recherche sémantique dans une liste de questions fréquentes.
 6. **Recherche sémantique** (Extension) : Upload d'un fichier `.txt` et recherche des passages les plus pertinents.
 
+![Accuracy](accuracy.png)
+![Entités](entites.png)
+![Fill-mask](fillmask.png)
+![Matrice](matrice.png)
+![Sentiment](sentiment.png)
+![Token stats](token_stats.png)
+![Zero-shot](zeroshot.png)
+
+
 ## 🛠️ Installation et Lancement
 
 ### Prérequis
