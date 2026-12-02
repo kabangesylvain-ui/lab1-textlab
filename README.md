@@ -1,48 +1,120 @@
 # TextLab — Projet Lab 1
 
 **Auteur :** Sylvain Kabange Mbuya
-**Contexte :** Lab 1 — Transformers · Hugging Face · Gradio · Master's level
+**Contexte :** Lab 1 — Transformers · Hugging Face · Gradio · Niveau Master 2
 
 TextLab est une application web multi-tâches construite avec **Gradio** et **Hugging Face Transformers**. Elle regroupe six fonctionnalités de NLP (Traitement du Langage Naturel) basées sur de petits modèles de la famille BERT.
 
 ## 🌐 Application en ligne
+
 L'application est déployée et accessible ici : [TextLab sur Hugging Face](https://huggingface.co/spaces/sylvain-datascience/textlab-sylvain)
 
 ## 📸 Aperçu
 
-![Aperçu de l'application](screenshot.png)
+![Aperçu de l'application](sentiment.png)
 
 ## 🚀 Fonctionnalités
 
-1. **Sentiment** : Analyse de sentiment binaire (POSITIF / NÉGATIF).
-2. **Entités** : Reconnaissance d'entités nommées (Personnes, Organisations, Lieux).
-3. **Remplissez le champ vide** : Prédiction de mots masqués (Masked Language Modeling).
-4. **Zero-shot** : Classification de texte dans des catégories définies par l'utilisateur.
-5. **Recherche FAQ** : Recherche sémantique dans une liste de questions fréquentes.
-6. **Recherche sémantique** (Extension) : Upload d'un fichier `.txt` et recherche des passages les plus pertinents.
+1. **Sentiment** : analyse de sentiment binaire (POSITIF / NÉGATIF).
+2. **Entités** : reconnaissance d'entités nommées (Personnes, Organisations, Lieux).
+3. **Remplissez le champ vide** : prédiction de mots masqués (Masked Language Modeling).
+4. **Zero-shot** : classification de texte dans des catégories définies par l'utilisateur.
+5. **Recherche FAQ** : recherche sémantique dans une liste de questions fréquentes.
+6. **Recherche sémantique** (extension) : upload d'un fichier `.txt` et recherche des passages les plus pertinents.
 
-![Accuracy](accuracy.png)
-![Entités](entites.png)
-![Fill-mask](fillmask.png)
-![Matrice](matrice.png)
+## 🖼️ Captures d'écran
+
+### Analyse de sentiment
 ![Sentiment](sentiment.png)
-![Token stats](token_stats.png)
+
+### Reconnaissance d'entités nommées
+![Entités](entites.png)
+
+### Remplissez le champ vide (Fill-mask)
+![Fill-mask](fillmask.png)
+
+### Classification Zero-shot
 ![Zero-shot](zeroshot.png)
 
+## 📊 Évaluation et analyses
 
-## 🛠️ Installation et Lancement
+### Accuracy
+![Accuracy](accuracy.png)
+
+### Accuracy (TODO 1)
+![Accuracy TODO 1](accuracy_todo1.png)
+
+### Statistiques des tokens
+![Token stats](token_stats.png)
+
+### Matrice
+![Matrice](matrice.png)
+
+## 🛠️ Installation et lancement
 
 ### Prérequis
+
 - Python 3.9 ou supérieur
+- Git
 - Un environnement virtuel (recommandé)
 
 ### Étapes
 
-1. **Cloner le dépôt ou télécharger les fichiers.**
+1. **Cloner le dépôt :**
+   ```bash
+   git clone https://github.com/kabangesylvain-ui/lab1-textlab.git
+   cd lab1-textlab
+   ```
+
 2. **Créer et activer l'environnement virtuel :**
    ```bash
    python -m venv .venv
-   # Windows
+
+   # Windows (CMD / PowerShell)
    .venv\Scripts\activate
-   # macOS/Linux
+
+   # Windows (Git Bash)
+   source .venv/Scripts/activate
+
+   # macOS / Linux
    source .venv/bin/activate
+   ```
+
+3. **Installer les dépendances :**
+   ```bash
+   pip install -r requirements.txt
+   ```
+   Si le fichier `requirements.txt` n'existe pas, installez les paquets principaux :
+   ```bash
+   pip install gradio transformers torch sentence-transformers
+   ```
+
+4. **Lancer l'application :**
+   ```bash
+   python app.py
+   ```
+
+5. **Ouvrir l'interface** dans le navigateur à l'adresse affichée dans le terminal (par défaut : http://127.0.0.1:7860).
+
+> Au premier lancement, les modèles Hugging Face sont téléchargés automatiquement. Une connexion internet est donc nécessaire, et cette étape peut prendre quelques minutes.
+
+## 📁 Structure du projet
+
+```
+lab1-textlab/
+├── app.py              # Application Gradio (point d'entrée)
+├── requirements.txt    # Dépendances Python
+├── README.md           # Ce fichier
+└── *.png               # Captures d'écran et graphiques utilisés dans le README
+```
+
+## 🧰 Technologies
+
+- [Python](https://www.python.org/)
+- [Gradio](https://www.gradio.app/) : interface web
+- [Hugging Face Transformers](https://huggingface.co/docs/transformers) : modèles de NLP
+- [Hugging Face Spaces](https://huggingface.co/spaces) : déploiement
+
+## 👤 Auteur
+
+**Sylvain Kabange Mbuya** — Master 2
